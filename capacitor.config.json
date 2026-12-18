@@ -1,0 +1,13 @@
+{
+  "appId": "com.exemplo.voo",
+  "appName": "Voo — jogo de reflexo",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  },
+  "backgroundColor": "#0e1a2b"
+}
